@@ -1,9 +1,10 @@
-/*! tailwindcss v4.1.9 | MIT License | https://tailwindcss.com */
+/*! tailwindcss v4.1.11 | MIT License | https://tailwindcss.com */
 @layer properties;
 @layer theme, base, components, utilities;
 @layer theme {
   :root, :host {
-    --font-sans: "Noto Sans Khmer","Poppins", sans-serif;
+    --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+      "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-amber-50: oklch(98.7% 0.022 95.277);
@@ -1244,110 +1245,110 @@
     }
   }
   .dark\:border {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       border-style: var(--tw-border-style);
       border-width: 1px;
     }
   }
   .dark\:border-gray-600 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       border-color: var(--color-gray-600);
     }
   }
   .dark\:border-gray-700 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       border-color: var(--color-gray-700);
     }
   }
   .dark\:border-neutral-600 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       border-color: var(--color-neutral-600);
     }
   }
   .dark\:border-neutral-700 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       border-color: var(--color-neutral-700);
     }
   }
   .dark\:bg-amber-50 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       background-color: var(--color-amber-50);
     }
   }
   .dark\:bg-gray-700 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       background-color: var(--color-gray-700);
     }
   }
   .dark\:bg-neutral-50 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       background-color: var(--color-neutral-50);
     }
   }
   .dark\:bg-neutral-700 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       background-color: var(--color-neutral-700);
     }
   }
   .dark\:bg-neutral-800 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       background-color: var(--color-neutral-800);
     }
   }
   .dark\:bg-neutral-900 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       background-color: var(--color-neutral-900);
     }
   }
   .dark\:bg-transparent {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       background-color: transparent;
     }
   }
   .dark\:text-gray-300 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       color: var(--color-gray-300);
     }
   }
   .dark\:text-gray-400 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       color: var(--color-gray-400);
     }
   }
   .dark\:text-neutral-50 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       color: var(--color-neutral-50);
     }
   }
   .dark\:text-neutral-200 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       color: var(--color-neutral-200);
     }
   }
   .dark\:text-neutral-900 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       color: var(--color-neutral-900);
     }
   }
   .dark\:text-white {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       color: var(--color-white);
     }
   }
   .dark\:placeholder-gray-400 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &::placeholder {
         color: var(--color-gray-400);
       }
     }
   }
   .dark\:ring-offset-gray-800 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       --tw-ring-offset-color: var(--color-gray-800);
     }
   }
   .dark\:before\:border-neutral-600 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &::before {
         content: var(--tw-content);
         border-color: var(--color-neutral-600);
@@ -1355,7 +1356,7 @@
     }
   }
   .dark\:after\:border-neutral-600 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &::after {
         content: var(--tw-content);
         border-color: var(--color-neutral-600);
@@ -1363,7 +1364,7 @@
     }
   }
   .dark\:hover\:bg-neutral-700 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &:hover {
         @media (hover: hover) {
           background-color: var(--color-neutral-700);
@@ -1372,7 +1373,7 @@
     }
   }
   .dark\:hover\:bg-neutral-800 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &:hover {
         @media (hover: hover) {
           background-color: var(--color-neutral-800);
@@ -1381,7 +1382,7 @@
     }
   }
   .dark\:hover\:bg-white\/10 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &:hover {
         @media (hover: hover) {
           background-color: color-mix(in srgb, #fff 10%, transparent);
@@ -1393,7 +1394,7 @@
     }
   }
   .dark\:hover\:text-neutral-500 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &:hover {
         @media (hover: hover) {
           color: var(--color-neutral-500);
@@ -1402,28 +1403,28 @@
     }
   }
   .dark\:focus\:border-blue-500 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &:focus {
         border-color: var(--color-blue-500);
       }
     }
   }
   .dark\:focus\:bg-neutral-700 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &:focus {
         background-color: var(--color-neutral-700);
       }
     }
   }
   .dark\:focus\:bg-neutral-800 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &:focus {
         background-color: var(--color-neutral-800);
       }
     }
   }
   .dark\:focus\:bg-white\/10 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &:focus {
         background-color: color-mix(in srgb, #fff 10%, transparent);
         @supports (color: color-mix(in lab, red, red)) {
@@ -1433,107 +1434,17 @@
     }
   }
   .dark\:focus\:text-neutral-500 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &:focus {
         color: var(--color-neutral-500);
       }
     }
   }
   .dark\:focus\:ring-blue-500 {
-    &:where(.dark, .dark *) {
+    @media (prefers-color-scheme: dark) {
       &:focus {
         --tw-ring-color: var(--color-blue-500);
       }
-    }
-  }
-  .hs-collapse-open\:block {
-    &.hs-collapse.open {
-      display: block;
-    }
-    &.hs-collapse-toggle.open {
-      display: block;
-    }
-    .hs-collapse.open & {
-      display: block;
-    }
-    .hs-collapse-toggle.open & {
-      display: block;
-    }
-  }
-  .hs-collapse-open\:hidden {
-    &.hs-collapse.open {
-      display: none;
-    }
-    &.hs-collapse-toggle.open {
-      display: none;
-    }
-    .hs-collapse.open & {
-      display: none;
-    }
-    .hs-collapse-toggle.open & {
-      display: none;
-    }
-  }
-  .hs-carousel-active\:border-blue-700 {
-    &.active {
-      border-color: var(--color-blue-700);
-    }
-    .active & {
-      border-color: var(--color-blue-700);
-    }
-  }
-  .hs-carousel-active\:bg-blue-700 {
-    &.active {
-      background-color: var(--color-blue-700);
-    }
-    .active & {
-      background-color: var(--color-blue-700);
-    }
-  }
-  .dark\:hs-carousel-active\:border-blue-500 {
-    &:where(.dark, .dark *) {
-      &.active {
-        border-color: var(--color-blue-500);
-      }
-      .active & {
-        border-color: var(--color-blue-500);
-      }
-    }
-  }
-  .dark\:hs-carousel-active\:bg-blue-500 {
-    &:where(.dark, .dark *) {
-      &.active {
-        background-color: var(--color-blue-500);
-      }
-      .active & {
-        background-color: var(--color-blue-500);
-      }
-    }
-  }
-  .hs-carousel-disabled\:pointer-events-none {
-    &.disabled {
-      pointer-events: none;
-    }
-    .disabled & {
-      pointer-events: none;
-    }
-  }
-  .hs-carousel-disabled\:opacity-50 {
-    &.disabled {
-      opacity: 50%;
-    }
-    .disabled & {
-      opacity: 50%;
-    }
-  }
-  .hs-dark-mode-active\:block {
-    .dark & {
-      display: block;
-    }
-  }
-  .hs-dark-mode-active\:hidden {
-    .dark & {
-      display: none;
     }
   }
 }
